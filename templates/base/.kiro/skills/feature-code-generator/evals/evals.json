@@ -1,0 +1,95 @@
+{
+  "skill_name": "feature-code-generator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "设计文档已确认，请根据 /feature-design/user-management/ 目录下的设计文档生成用户管理模块的代码",
+      "expected_output": "按顺序生成代码文件：types.ts → api/index.ts → schema.ts → query hooks → mutation hooks → 页面组件 → mock 数据 → 路由配置，所有代码符合项目规范",
+      "files": [
+        "/feature-design/user-management/requirements.md",
+        "/feature-design/user-management/module-design.md",
+        "/feature-design/user-management/data-structure.md",
+        "/feature-design/user-management/api-design.md",
+        "/feature-design/user-management/component-interaction.md"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "feature-design/order-list 的设计文档已经完成，帮我创建订单列表页面的代码，并进行浏览器测试",
+      "expected_output": "生成订单列表模块的完整代码，包括类型定义、API 函数、TanStack Query hooks、页面组件、Mock 数据，然后启动开发服务器，使用 Chrome DevTools MCP 进行自动化浏览器测试，生成测试报告",
+      "files": [
+        "/feature-design/order-list/requirements.md",
+        "/feature-design/order-list/module-design.md",
+        "/feature-design/order-list/data-structure.md",
+        "/feature-design/order-list/api-design.md",
+        "/feature-design/order-list/component-interaction.md"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "根据任务管理模块的技术设计文档实现功能，设计文档在 /feature-design/task-management/ 目录",
+      "expected_output": "读取任务管理模块的设计文档，生成符合项目规范的 React + TypeScript 代码，包括表格组件、表单组件、API 集成等",
+      "files": [
+        "/feature-design/task-management/requirements.md",
+        "/feature-design/task-management/module-design.md",
+        "/feature-design/task-management/data-structure.md",
+        "/feature-design/task-management/api-design.md",
+        "/feature-design/task-management/component-interaction.md"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "帮我把 feature-design/candidate-list 的设计转换为代码，需要包含筛选、分页、新增、编辑、删除功能",
+      "expected_output": "生成候选人列表模块的完整代码，包含 TanStack Table 表格组件、React Hook Form 表单、TanStack Query 数据管理、完整的 CRUD 功能",
+      "files": [
+        "/feature-design/candidate-list/requirements.md",
+        "/feature-design/candidate-list/module-design.md",
+        "/feature-design/candidate-list/data-structure.md",
+        "/feature-design/candidate-list/api-design.md",
+        "/feature-design/candidate-list/component-interaction.md"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "设计文档准备好了，开始编码吧，功能是员工入职管理，文档在 feature-design/onboarding",
+      "expected_output": "读取入职管理模块的设计文档，按照项目规范生成代码，包括类型定义、API 层、Query/Mutation hooks、页面组件、Mock 数据，并更新路由配置",
+      "files": [
+        "/feature-design/onboarding/requirements.md",
+        "/feature-design/onboarding/module-design.md",
+        "/feature-design/onboarding/data-structure.md",
+        "/feature-design/onboarding/api-design.md",
+        "/feature-design/onboarding/component-interaction.md"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "代码生成完成后，帮我用浏览器测试一下新创建的页面是否正常工作",
+      "expected_output": "1. 使用 controlBashProcess 启动开发服务器 (npm run dev)；2. 使用 mcp_chrome_devtools_new_page 打开浏览器；3. 导航到功能页面；4. 使用 take_snapshot 获取页面结构；5. 使用 list_console_messages 检查错误；6. 根据 component-interaction.md 测试交互（click、fill）；7. 使用 take_screenshot 截图；8. 生成 test-report.md 测试报告",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "启动开发服务器并测试 feature-design/ai-interview-control 的滑块组件交互",
+      "expected_output": "1. 使用 controlBashProcess 启动 npm run dev；2. 打开浏览器导航到面试设置页面；3. 获取页面快照找到 InterviewDurationSlider 组件；4. 测试滑块拖动交互；5. 验证显示值更新；6. 检查控制台无错误；7. 截图记录测试过程；8. 生成测试报告",
+      "files": ["/feature-design/ai-interview-control/component-interaction.md"]
+    },
+    {
+      "id": 8,
+      "prompt": "测试新创建的表单页面，包括输入验证和提交功能",
+      "expected_output": "1. 启动开发服务器；2. 打开表单页面；3. 测试空表单提交（验证错误提示）；4. 使用 mcp_chrome_devtools_fill 填写表单字段；5. 测试提交按钮点击；6. 验证成功/失败提示；7. 检查控制台错误；8. 截图记录各状态；9. 生成详细测试报告",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "对生成的代码进行完整的端到端测试，包括 CRUD 操作",
+      "expected_output": "完整的 E2E 测试流程：1. 启动服务器；2. 测试列表页加载；3. 测试新增功能（打开弹窗、填写表单、提交）；4. 测试编辑功能；5. 测试删除功能（确认对话框）；6. 测试筛选和分页；7. 每步截图记录；8. 生成包含所有测试结果的 test-report.md",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "检查页面是否有控制台错误，并截图保存当前页面状态",
+      "expected_output": "1. 使用 mcp_chrome_devtools_list_console_messages 获取所有控制台消息；2. 筛选 error 和 warn 类型；3. 使用 mcp_chrome_devtools_take_screenshot 截图保存到 feature-design/[feature-name]/screenshots/ 目录；4. 如有错误，详细记录错误信息和堆栈",
+      "files": []
+    }
+  ]
+}

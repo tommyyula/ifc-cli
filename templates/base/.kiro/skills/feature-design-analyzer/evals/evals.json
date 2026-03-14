@@ -1,0 +1,47 @@
+{
+  "skill_name": "feature-design-analyzer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我分析一下 Confluence 页面 12345678 的需求，这是一个用户管理模块的需求文档，需要做技术设计",
+      "expected_output": "生成完整的技术设计文档到 /feature-design/wiki-12345678-userManagement/ 目录，包含 requirements.md、module-design.md、component-interaction.md、data-structure.md、api-design.md",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我有一个 Jira issue BP-10086，是关于订单列表页面的需求，请帮我做需求拆分和接口设计",
+      "expected_output": "从 Jira 读取需求内容，拆分子需求，生成技术设计文档到 /feature-design/jira-BP-10086-orderList/ 目录",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "需要开发一个新的任务管理页面，需求在 Confluence 页面 87654321 和 Jira issue BP-20001 里，帮我整合分析一下",
+      "expected_output": "同时从 Confluence 和 Jira 读取需求，整合后生成技术设计文档到 /feature-design/jira-BP-20001-taskManagement/ 目录（Jira 优先作为主标识）",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "分析 Jira RP-159 的 AI 面试控制需求",
+      "expected_output": "从 Jira 读取 RP-159 需求，生成技术设计文档到 /feature-design/jira-RP-159-aiInterviewControl/ 目录",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "帮我分析 Wiki 页面 124178718 的 People Directory 需求",
+      "expected_output": "从 Confluence 读取页面内容，生成技术设计文档到 /feature-design/wiki-124178718-peopleDirectory/ 目录",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "https://jira.logisticsteam.com/browse/AIAG-1325 这个需求帮我做技术设计",
+      "expected_output": "从 URL 提取 Jira Issue Key AIAG-1325，读取需求内容，生成技术设计文档到 /feature-design/jira-AIAG-1325-interviewDurationCallback/ 目录",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "https://wiki.logisticsteam.com/pages/viewpage.action?pageId=124178718 这个 Wiki 页面的需求帮我分析一下",
+      "expected_output": "从 URL 提取 pageId 124178718，读取 Confluence 页面内容，生成技术设计文档到 /feature-design/wiki-124178718-peopleDirectory/ 目录",
+      "files": []
+    }
+  ]
+}
